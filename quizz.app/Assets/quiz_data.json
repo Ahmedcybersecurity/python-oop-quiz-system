@@ -1,0 +1,42 @@
+[
+  {
+    "type": "MCQ",
+    "text": "What does __init__ do?",
+    "category": "Classes",
+    "marks": 1,
+    "options": "Deletes|Initializes|Copies|Closes",
+    "correct": 2,
+    "difficulty": "Easy",
+    "explanation": "__init__ initializes a newly created object instance."
+  },
+  {
+    "type": "MCQ",
+    "text": "Which module provides abc?",
+    "category": "Abstraction",
+    "marks": 1,
+    "options": "math|abc|os|random",
+    "correct": 2,
+    "difficulty": "Easy",
+    "explanation": "Python's built-in abc module provides ABC and @abstractmethod."
+  },
+  {
+    "type": "TF",
+    "text": "Python supports multiple inheritance",
+    "category": "Inheritance",
+    "marks": 1,
+    "options": "",
+    "correct": true,
+    "difficulty": "Medium",
+    "explanation": "A Python class can inherit from multiple parent classes resolved via MRO."
+  },
+  {
+    "type": "TF",
+    "text": "Python overloads methods by name",
+    "category": "Polymorphism",
+    "marks": 1,
+    "options": "",
+    "correct": false,
+    "difficulty": "Medium",
+    "explanation": "Defining a method with the same name overwrites the previous definition in Python."
+  }
+]

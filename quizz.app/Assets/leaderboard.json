@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Student",
+    "score": 0.25,
+    "total": 11,
+    "duration_sec": 38.8,
+    "timestamp": "2026-12-16 22:06",
+    "mode": "Exam",
+    "category_stats": {
+      "Inheritance": 25.0,
+      "Polymorphism": 0.0,
+      "Classes": 100.0,
+      "Abstraction": 0.0
+    }
+  }
+]

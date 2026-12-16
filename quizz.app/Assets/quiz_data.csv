@@ -1,0 +1,5 @@
+type,text,category,marks,options,correct,difficulty,explanation
+MCQ,What does __init__ do?,Classes,1,Deletes|Initializes|Copies|Closes,2,Easy,__init__ initializes a newly created object instance.
+MCQ,Which module provides abc?,Abstraction,1,math|abc|os|random,2,Easy,Python's built-in abc module provides ABC and @abstractmethod.
+TF,Python supports multiple inheritance,Inheritance,1,,True,Medium,A Python class can inherit from multiple parent classes resolved via MRO.
+TF,Python overloads methods by name,Polymorphism,1,,False,Medium,Defining a method with the same name overwrites the previous definition in Python.
